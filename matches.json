@@ -64,7 +64,6 @@
             "📅 Domenica 23 Maggio 2027\n🕒 00:00\n➡️ Genoa vs Bologna\n🔗 https://www.diretta.it/partita/calcio/bologna-0M9xNN8N/genoa-d0PJxeie/?mid=AyYaOTXR"
         ],
         "GENOA (PRIMAVERA)": [
-            "📅 Martedì 1 Dicembre 2026\n🕒 15:30\n➡️ Genoa U20 vs Empoli U20\n🔗 https://www.diretta.it/partita/calcio/empoli-Y3bUMhHT/genoa-zDpdICPp/?mid=Kd4lQHOP",
             "📅 Martedì 15 Dicembre 2026\n🕒 12:00\n➡️ Genoa U20 vs Cagliari U20\n🔗 https://www.diretta.it/partita/calcio/cagliari-ju9PNY1N/genoa-zDpdICPp/?mid=0UCyLjj3",
             "📅 Domenica 3 Gennaio 2027\n🕒 00:00\n➡️ Genoa U20 vs Lazio U20\n🔗 https://www.diretta.it/partita/calcio/genoa-zDpdICPp/lazio-Sp2nsd2o/?mid=65htgy2n",
             "📅 Domenica 10 Gennaio 2027\n🕒 00:00\n➡️ Genoa U20 vs Como U20\n🔗 https://www.diretta.it/partita/calcio/como-E1QRYXSK/genoa-zDpdICPp/?mid=4tILEUoK",
@@ -244,7 +243,7 @@
             "📅 Domenica 25 Aprile 2027\n🕒 00:00\n➡️ Juventus U23 vs Alcione Milano\n🔗 https://www.diretta.it/partita/calcio/alcione-milano-OdthnF7f/juventus-pW9laeGO/?mid=h4s51PKs"
         ],
         "CHIAVARI PALLANUOTO": [
-            "📅 Mercoledì 9 Dicembre 2026\n🕒 16:00\n➡️ Chiavari vs Savona\n🔗 https://www.diretta.it/partita/pallanuoto/chiavari-AuRWGSSp/savona-zPvJ2pr4/?mid=CIHbNp2l",
+            "📅 Mercoledì 9 Dicembre 2026\n🕒 17:30\n➡️ Chiavari vs Savona\n🔗 https://www.diretta.it/partita/pallanuoto/chiavari-AuRWGSSp/savona-zPvJ2pr4/?mid=CIHbNp2l",
             "📅 Sabato 30 Gennaio 2027\n🕒 00:00\n➡️ Chiavari vs Pro Recco\n🔗 https://www.diretta.it/partita/pallanuoto/chiavari-AuRWGSSp/pro-recco-2BtB46Di/?mid=4AeBg9rp",
             "📅 Sabato 13 Febbraio 2027\n🕒 00:00\n➡️ Chiavari vs Napoli\n🔗 https://www.diretta.it/partita/pallanuoto/chiavari-AuRWGSSp/napoli-OYfPB26H/?mid=tz9U2Yxe",
             "📅 Mercoledì 3 Marzo 2027\n🕒 00:00\n➡️ Chiavari vs Ortigia\n🔗 https://www.diretta.it/partita/pallanuoto/chiavari-AuRWGSSp/ortigia-IVja5w42/?mid=jLd3ygqK",
@@ -330,7 +329,9 @@
         "📅 Venerdì 27 Novembre 2026\n🕒 20:30\n➡️ Saintes vs Val d'Oise\n🔗 https://www.diretta.it/partita/pallamano/saintes-42XF3dbr/val-d-oise-fkkplLVI/?mid=p2xALojU",
         "📅 Domenica 3 Gennaio 2027\n🕒 12:30\n➡️ Inter vs Sassuolo\n🔗 https://www.diretta.it/partita/calcio/inter-Iw7eKK25/sassuolo-QDdvI0zl/",
         "📅 Martedì 5 Gennaio 2027\n🕒 20:45\n➡️ Milan vs Fiorentina\n🔗 https://www.diretta.it/partita/calcio/ac-milan-8Sa8HInO/fiorentina-Q3A3IbXH/",
-        "📅 Mercoledì 6 Gennaio 2027\n🕒 15:00\n➡️ Lecce vs Parma\n🔗 https://www.diretta.it/partita/calcio/lecce-G8lYsMgU/parma-6DxlaxHN/"
+        "📅 Mercoledì 6 Gennaio 2027\n🕒 15:00\n➡️ Lecce vs Parma\n🔗 https://www.diretta.it/partita/calcio/lecce-G8lYsMgU/parma-6DxlaxHN/",
+        "📅 Domenica 6 Dicembre 2026\n🕒 17:30\n➡️ Scafatese vs Casarano\n🔗 https://www.diretta.it/partita/calcio/casarano-Mc1agWrH/scafatese-plMTaQu7/?mid=C8nTuvUg",
+        "📅 Venerdì 11 Dicembre 2026\n🕒 20:00\n➡️ Capurso vs AS Roma\n🔗 https://www.diretta.it/partita/calcio-a-5/as-roma-ULFg7AzD/capurso-8IPkhKfS/?mid=lllM8Vnp"
     ],
     "blacklist": [
         "https://www.diretta.it/partita/calcio/cska-sofia-0xFNNECi/qarabag-agdam-Qgd3eSin/?mid=IibkzKD6",
@@ -423,6 +424,8 @@
         "https://www.diretta.it/partita/basket/derthona-tortona-0OZBANVT/pallacanestro-trieste-f7SJ0Orj/?mid=SAiQ0XFE": "🟢",
         "https://www.diretta.it/partita/basket/derthona-tortona-0OZBANVT/pallacanestro-trieste-f7SJ0Orj/": "🟢",
         "https://www.diretta.it/partita/calcio/ac-milan-8Sa8HInO/fiorentina-Q3A3IbXH/": "🟢",
-        "https://www.diretta.it/partita/calcio/lecce-G8lYsMgU/parma-6DxlaxHN/": "🟢"
+        "https://www.diretta.it/partita/calcio/lecce-G8lYsMgU/parma-6DxlaxHN/": "🟢",
+        "https://www.diretta.it/partita/calcio/casarano-Mc1agWrH/scafatese-plMTaQu7/?mid=C8nTuvUg": "🟢",
+        "https://www.diretta.it/partita/calcio-a-5/as-roma-ULFg7AzD/capurso-8IPkhKfS/?mid=lllM8Vnp": "🟢"
     }
 }
