@@ -75,7 +75,8 @@
             "📅 Sabato 27 Febbraio 2027\n🕒 00:00\n➡️ Sampdoria vs Padova\n🔗 https://www.diretta.it/partita/calcio/padova-2gUwEtrE/sampdoria-nJbCGx2U/?mid=8hJIlYYI",
             "📅 Sabato 6 Marzo 2027\n🕒 00:00\n➡️ Sampdoria vs Cesena\n🔗 https://www.diretta.it/partita/calcio/cesena-xddf1qfh/sampdoria-nJbCGx2U/?mid=f5oGOvGk",
             "📅 Sabato 20 Marzo 2027\n🕒 00:00\n➡️ Sampdoria vs Empoli\n🔗 https://www.diretta.it/partita/calcio/empoli-0ESCnI1H/sampdoria-nJbCGx2U/?mid=86GQvCNp",
-            "📅 Sabato 10 Aprile 2027\n🕒 00:00\n➡️ Sampdoria vs Palermo\n🔗 https://www.diretta.it/partita/calcio/palermo-n38Nktmn/sampdoria-nJbCGx2U/?mid=pORCv9S8"
+            "📅 Sabato 10 Aprile 2027\n🕒 00:00\n➡️ Sampdoria vs Palermo\n🔗 https://www.diretta.it/partita/calcio/palermo-n38Nktmn/sampdoria-nJbCGx2U/?mid=pORCv9S8",
+            "📅 Sabato 17 Aprile 2027\n🕒 00:00\n➡️ Sampdoria vs Carrarese\n🔗 https://www.diretta.it/partita/calcio/carrarese-hG4fg4z3/sampdoria-nJbCGx2U/?mid=4CUSuD9U"
         ],
         "SAMPDORIA (PRIMAVERA)": [
             "📅 Sabato 12 Dicembre 2026\n🕒 14:30\n➡️ Sampdoria U19 vs Venezia U19\n🔗 https://www.diretta.it/partita/calcio/sampdoria-KWvL3Bg9/venezia-Ika5Ajtc/?mid=nqCH3xum",
@@ -297,7 +298,8 @@
         "📅 Martedì 5 Gennaio 2027\n🕒 20:45\n➡️ Milan vs Fiorentina\n🔗 https://www.diretta.it/partita/calcio/ac-milan-8Sa8HInO/fiorentina-Q3A3IbXH/",
         "📅 Mercoledì 6 Gennaio 2027\n🕒 15:00\n➡️ Lecce vs Parma\n🔗 https://www.diretta.it/partita/calcio/lecce-G8lYsMgU/parma-6DxlaxHN/",
         "📅 Venerdì 11 Dicembre 2026\n🕒 20:00\n➡️ Capurso vs AS Roma\n🔗 https://www.diretta.it/partita/calcio-a-5/as-roma-ULFg7AzD/capurso-8IPkhKfS/?mid=lllM8Vnp",
-        "📅 Sabato 5 Dicembre 2026\n🕒 19:30\n➡️ Koblenz vs PS Karlsruhe\n🔗 https://www.diretta.it/partita/basket/koblenz-OhlJx2Cs/ps-karlsruhe-vBjlFEo7/?mid=htN2hC3t"
+        "📅 Sabato 5 Dicembre 2026\n🕒 19:30\n➡️ Koblenz vs PS Karlsruhe\n🔗 https://www.diretta.it/partita/basket/koblenz-OhlJx2Cs/ps-karlsruhe-vBjlFEo7/?mid=htN2hC3t",
+        "📅 Sabato 5 Dicembre 2026\n🕒 15:00\n➡️ Radnicki Beograd D vs Beograd D\n🔗 https://www.diretta.it/partita/volley/ok-beograd-z35jxhzp/radnicki-beograd-4ALoJXbd/?mid=0bteTSCl"
     ],
     "blacklist": [
         "https://www.diretta.it/partita/calcio/cska-sofia-0xFNNECi/qarabag-agdam-Qgd3eSin/?mid=IibkzKD6",
@@ -394,6 +396,7 @@
         "https://www.diretta.it/partita/calcio/lecce-G8lYsMgU/parma-6DxlaxHN/": "🟢",
         "https://www.diretta.it/partita/calcio/casarano-Mc1agWrH/scafatese-plMTaQu7/?mid=C8nTuvUg": "🔴",
         "https://www.diretta.it/partita/calcio-a-5/as-roma-ULFg7AzD/capurso-8IPkhKfS/?mid=lllM8Vnp": "🟢",
-        "https://www.diretta.it/partita/basket/koblenz-OhlJx2Cs/ps-karlsruhe-vBjlFEo7/?mid=htN2hC3t": "🟢"
+        "https://www.diretta.it/partita/basket/koblenz-OhlJx2Cs/ps-karlsruhe-vBjlFEo7/?mid=htN2hC3t": "🟢",
+        "https://www.diretta.it/partita/volley/ok-beograd-z35jxhzp/radnicki-beograd-4ALoJXbd/?mid=0bteTSCl": "🟢"
     }
 }
