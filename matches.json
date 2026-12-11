@@ -297,7 +297,8 @@
         "📅 Mercoledì 6 Gennaio 2027\n🕒 15:00\n➡️ Lecce vs Parma\n🔗 https://www.diretta.it/partita/calcio/lecce-G8lYsMgU/parma-6DxlaxHN/",
         "📅 Venerdì 11 Dicembre 2026\n🕒 20:00\n➡️ Capurso vs AS Roma\n🔗 https://www.diretta.it/partita/calcio-a-5/as-roma-ULFg7AzD/capurso-8IPkhKfS/?mid=lllM8Vnp",
         "📅 Sabato 5 Dicembre 2026\n🕒 19:30\n➡️ Koblenz vs PS Karlsruhe\n🔗 https://www.diretta.it/partita/basket/koblenz-OhlJx2Cs/ps-karlsruhe-vBjlFEo7/?mid=htN2hC3t",
-        "📅 Sabato 5 Dicembre 2026\n🕒 15:00\n➡️ Radnicki Beograd D vs Beograd D\n🔗 https://www.diretta.it/partita/volley/ok-beograd-z35jxhzp/radnicki-beograd-4ALoJXbd/?mid=0bteTSCl"
+        "📅 Sabato 5 Dicembre 2026\n🕒 15:00\n➡️ Radnicki Beograd D vs Beograd D\n🔗 https://www.diretta.it/partita/volley/ok-beograd-z35jxhzp/radnicki-beograd-4ALoJXbd/?mid=0bteTSCl",
+        "📅 Sabato 12 Dicembre 2026\n🕒 18:00\n➡️ BBC Nord vs Vienna\n🔗 https://www.diretta.it/partita/basket/bbc-nord-QXZj5FHs/vienna-pG2944ye/?mid=fLNV2xLq"
     ],
     "blacklist": [
         "https://www.diretta.it/partita/calcio/cska-sofia-0xFNNECi/qarabag-agdam-Qgd3eSin/?mid=IibkzKD6",
@@ -368,7 +369,7 @@
         "https://www.diretta.it/partita/calcio/napoli-69Dxbc61/sassuolo-QDdvI0zl/?mid=zqJdrTel": "🔴",
         "https://www.diretta.it/partita/calcio/genoa-d0PJxeie/torino-MZFZnvX4/?mid=hfAwFRWP": "🟢",
         "https://www.diretta.it/partita/calcio/bologna-0M9xNN8N/como-ttyLthOA/?mid=nebCGv8U": "🟢",
-        "https://www.diretta.it/partita/calcio/folgore-caratese-QJdMoMJ8/juventus-pW9laeGO/?mid=4Kp8PXd3": "🟢",
+        "https://www.diretta.it/partita/calcio/folgore-caratese-QJdMoMJ8/juventus-pW9laeGO/?mid=4Kp8PXd3": "🔴",
         "https://www.diretta.it/partita/calcio/guidonia-1937-O44quWxq/spezia-re6VD39b/?mid=23ANCiof": "🟢",
         "https://www.diretta.it/partita/calcio/atalanta-8C9JjMXu/lazio-URcSl02h/?mid=djaH7qPa": "🟢",
         "https://www.diretta.it/partita/basket/aris-fND8BWOm/derthona-tortona-0OZBANVT/?mid=x8cJbF7t": "🟢",
@@ -397,6 +398,9 @@
         "https://www.diretta.it/partita/basket/koblenz-OhlJx2Cs/ps-karlsruhe-vBjlFEo7/?mid=htN2hC3t": "🟢",
         "https://www.diretta.it/partita/volley/ok-beograd-z35jxhzp/radnicki-beograd-4ALoJXbd/?mid=0bteTSCl": "🟢",
         "https://www.diretta.it/partita/pallanuoto/brescia-dYuF3QSc/pro-recco-2BtB46Di/?mid=Y5iJsFm3": "🟢",
-        "https://www.diretta.it/partita/pallanuoto/chiavari-AuRWGSSp/savona-zPvJ2pr4/?mid=CIHbNp2l": "🟢"
+        "https://www.diretta.it/partita/pallanuoto/chiavari-AuRWGSSp/savona-zPvJ2pr4/?mid=CIHbNp2l": "🟢",
+        "https://www.diretta.it/partita/calcio/sampdoria-KWvL3Bg9/venezia-Ika5Ajtc/?mid=nqCH3xum": "🟢",
+        "https://www.diretta.it/partita/basket/bbc-nord-QXZj5FHs/vienna-pG2944ye/?mid=fLNV2xLq": "🟢",
+        "https://www.diretta.it/partita/calcio/cesena-CxQ1OA3h/genoa-jT8EW0aL/?mid=r98eZFyR": "🟢"
     }
 }
