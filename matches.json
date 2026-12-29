@@ -67,7 +67,7 @@
         "SAMPDORIA (PRIMA SQUADRA)": [
             "📅 Venerdì 15 Gennaio 2027\n🕒 00:00\n➡️ Sampdoria vs Mantova\n🔗 https://www.diretta.it/partita/calcio/mantova-z7WK5Pwb/sampdoria-nJbCGx2U/?mid=vJhvYiKD",
             "📅 Sabato 6 Febbraio 2027\n🕒 00:00\n➡️ Sampdoria vs Ascoli\n🔗 https://www.diretta.it/partita/calcio/ascoli-hd6UOqvB/sampdoria-nJbCGx2U/?mid=z1OEtvP6",
-            "📅 Sabato 20 Febbraio 2027\n🕒 00:00\n➡️ Sampdoria vs Avellino\n🔗 https://www.diretta.it/partita/calcio/avellino-A332L1f5/sampdoria-nJbCGx2U/?mid=n1cjbo6F",
+            "📅 Venerdì 19 Febbraio 2027\n🕒 00:00\n➡️ Sampdoria vs Avellino\n🔗 https://www.diretta.it/partita/calcio/avellino-A332L1f5/sampdoria-nJbCGx2U/?mid=n1cjbo6F",
             "📅 Sabato 27 Febbraio 2027\n🕒 00:00\n➡️ Sampdoria vs Padova\n🔗 https://www.diretta.it/partita/calcio/padova-2gUwEtrE/sampdoria-nJbCGx2U/?mid=8hJIlYYI",
             "📅 Sabato 6 Marzo 2027\n🕒 00:00\n➡️ Sampdoria vs Cesena\n🔗 https://www.diretta.it/partita/calcio/cesena-xddf1qfh/sampdoria-nJbCGx2U/?mid=f5oGOvGk",
             "📅 Sabato 20 Marzo 2027\n🕒 00:00\n➡️ Sampdoria vs Empoli\n🔗 https://www.diretta.it/partita/calcio/empoli-0ESCnI1H/sampdoria-nJbCGx2U/?mid=86GQvCNp",
@@ -292,7 +292,8 @@
         "📅 Venerdì 15 Gennaio 2027\n🕒 20:45\n➡️ Atalanta vs Roma\n🔗 https://www.diretta.it/partita/calcio/as-roma-zVqqL0ma/atalanta-8C9JjMXu/",
         "📅 Domenica 10 Gennaio 2027\n🕒 18:00\n➡️ Torino vs Atalanta\n🔗 https://www.diretta.it/partita/calcio/atalanta-8C9JjMXu/torino-MZFZnvX4/?mid=UZLosaY8",
         "📅 Domenica 10 Gennaio 2027\n🕒 15:00\n➡️ Parma vs Venezia\n🔗 https://www.diretta.it/partita/calcio/parma-6DxlaxHN/venezia-MkPmVv50/",
-        "📅 Sabato 9 Gennaio 2027\n🕒 20:45\n➡️ Bologna vs Genoa\n🔗 https://www.diretta.it/partita/calcio/bologna-0M9xNN8N/genoa-d0PJxeie/"
+        "📅 Sabato 9 Gennaio 2027\n🕒 20:45\n➡️ Bologna vs Genoa\n🔗 https://www.diretta.it/partita/calcio/bologna-0M9xNN8N/genoa-d0PJxeie/",
+        "📅 Mercoledì 30 Dicembre 2026\n🕒 18:30\n➡️ Cedevita Olimpija vs Aris\n🔗 https://www.diretta.it/partita/basket/aris-fND8BWOm/cedevita-olimpija-M7fraCjJ/?mid=xpofPZHD"
     ],
     "blacklist": [
         "https://www.diretta.it/partita/calcio/cska-sofia-0xFNNECi/qarabag-agdam-Qgd3eSin/?mid=IibkzKD6",
@@ -404,6 +405,7 @@
         "https://www.diretta.it/partita/calcio/carpi-4Mj4hjbN/juventus-pW9laeGO/": "🟢",
         "https://www.diretta.it/partita/calcio/pianese-drgCKhvg/vado-8WeFoDPP/?mid=tlODu2xe": "🟢",
         "https://www.diretta.it/partita/calcio/pianese-drgCKhvg/vado-8WeFoDPP/": "🟢",
-        "https://www.diretta.it/partita/calcio/fiorentina-CQDyXNE9/genoa-jT8EW0aL/?mid=8da2cvD7": "🟢"
+        "https://www.diretta.it/partita/calcio/fiorentina-CQDyXNE9/genoa-jT8EW0aL/?mid=8da2cvD7": "🟢",
+        "https://www.diretta.it/partita/basket/aris-fND8BWOm/cedevita-olimpija-M7fraCjJ/?mid=xpofPZHD": "🟢"
     }
 }
